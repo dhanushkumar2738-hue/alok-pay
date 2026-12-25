@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#5425bd">
+<title>ALOK PAY</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f5f2ff;
+ color:#21183a;
+}
+header{
+ background:linear-gradient(135deg,#5425bd,#8655e9);
+ color:white;
+ padding:28px 20px;
+ border-radius:0 0 25px 25px;
+}
+.logo{font-size:27px;font-weight:bold}
+.tag{font-size:13px;margin-top:5px}
+.balance{
+ margin-top:28px;
+ background:#ffffff20;
+ padding:18px;
+ border-radius:16px;
+}
+.balance h1{margin:8px 0;font-size:30px}
+main{padding:20px}
+h3{margin-top:25px}
+.grid{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:14px;
+}
+.item{
+ background:white;
+ padding:22px 10px;
+ border-radius:16px;
+ text-align:center;
+ box-shadow:0 3px 12px #0000000d;
+ font-weight:bold;
+}
+.item span{display:block;font-size:28px;margin-bottom:10px}
+.note{
+ background:#eee8ff;
+ padding:16px;
+ border-radius:14px;
+ margin-top:25px;
+ font-size:13px;
+}
+footer{text-align:center;padding:25px;color:#777}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">💜 ALOK PAY</div>
+ <div class="tag">Your Digital Payment App</div>
+ <div class="balance">
+  <div>Demo Wallet Balance</div>
+  <h1>₹ 0.00</h1>
+  <small>यह केवल परीक्षण के लिए है</small>
+ </div>
+</header>
+<main>
+ <h3>Payment Services</h3>
+ <div class="grid">
+  <div class="item" onclick="demo('Scan QR')"><span>▦</span>Scan QR</div>
+  <div class="item" onclick="demo('Send Money')"><span>💸</span>Send Money</div>
+  <div class="item" onclick="demo('Bank Transfer')"><span>🏦</span>Bank Transfer</div>
+  <div class="item" onclick="demo('Transaction History')"><span>📜</span>History</div>
+ </div>
+ <div class="note">
+  <b>Welcome to ALOK PAY!</b>
+  <p>यह शुरुआती UI डेमो है। अभी असली पैसे का लेनदेन उपलब्ध नहीं है।</p>
+ </div>
+</main>
+<footer>© 2026 ALOK PAY</footer>
+<script>
+function demo(name){
+ alert(name+" - Demo feature coming soon!");
+}
+</script>
+</body>
+</html>
