@@ -1,0 +1,10 @@
+{
+  "name": "ALOK PAY",
+  "short_name": "ALOK PAY",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#673ab7",
+  "description": "ALOK PAY - Demo Payment App",
+  "icons": []
+}
